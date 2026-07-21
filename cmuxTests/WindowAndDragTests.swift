@@ -3276,10 +3276,10 @@ final class FilePreviewPanelTextSavingTests: XCTestCase {
         defaults.removePersistentDomain(forName: suiteName)
         defer { defaults.removePersistentDomain(forName: suiteName) }
 
-        XCTAssertEqual(WorkspaceFloatingDockMinimizeDestination.allCases.count, 4)
+        XCTAssertEqual(WorkspaceFloatingDockMinimizeDestination.allCases.count, 5)
         XCTAssertEqual(
             WorkspaceFloatingDockMinimizeDebugSettings.currentDestination(defaults: defaults),
-            .bottomShelf
+            .bottomRightPill
         )
 
         defaults.set(
@@ -3295,6 +3295,14 @@ final class FilePreviewPanelTextSavingTests: XCTestCase {
     func testWorkspaceFloatingDockMinimizedShelfLayoutAnchorsToWorkspaceWindow() throws {
         let parent = CGRect(x: 100, y: 100, width: 1_000, height: 700)
 
+        XCTAssertEqual(
+            try XCTUnwrap(WorkspaceFloatingDockMinimizedShelfLayout.frame(
+                parentFrame: parent,
+                itemCount: 2,
+                destination: .bottomRightPill
+            )),
+            CGRect(x: 986, y: 124, width: 90, height: 50)
+        )
         XCTAssertEqual(
             try XCTUnwrap(WorkspaceFloatingDockMinimizedShelfLayout.frame(
                 parentFrame: parent,
@@ -3324,6 +3332,14 @@ final class FilePreviewPanelTextSavingTests: XCTestCase {
             itemCount: 2,
             destination: .paletteOnly
         ))
+        XCTAssertEqual(
+            WorkspaceFloatingDockMinimizedShelfLayout.animationTargetFrame(
+                parentFrame: parent,
+                itemCount: 2,
+                destination: .bottomRightPill
+            ),
+            CGRect(x: 1_033, y: 131, width: 36, height: 36)
+        )
     }
 
     func testWorkspaceFloatingDockSeedsNativeNoteSurface() throws {
