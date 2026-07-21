@@ -1563,9 +1563,7 @@ final class cmuxUITests: XCTestCase {
     @MainActor
     func testWorkspaceDetailToolbarSurvivesCreateWorkspaceDelayedTerminalLifecycle() throws {
         let app = launchWorkspaceDetailCreateDelayedTerminalPreviewApp()
-        let initialTerminalDropdown = app.buttons["MobileTerminalDropdown"]
-        tap(initialTerminalDropdown, in: app)
-        tapMenuItem(app.buttons["MobileNewWorkspaceMenuItem"], in: app)
+        tap(app.buttons["MobileTerminalNewWorkspaceButton"], in: app)
 
         let backButton = app.buttons["MobileWorkspaceBackButton"]
         let titleMenu = workspaceTitleElement(in: app)
