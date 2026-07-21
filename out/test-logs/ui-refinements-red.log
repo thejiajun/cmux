@@ -1,0 +1,14 @@
+2026-07-21 10:50:45.957 xcodebuild[43138:77791141] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 10:50:45.957 xcodebuild[43138:77791141] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 10:51:11.365 xcodebuild[43138:77791141] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 10:51:11.365 xcodebuild[43138:77791141] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 10:51:53.342 xcodebuild[43138:77791141] [MT] IDETestOperationsObserverDebug: 90.030 elapsed -- Testing started completed.
+2026-07-21 10:51:53.342 xcodebuild[43138:77791141] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-07-21 10:51:53.342 xcodebuild[43138:77791141] [MT] IDETestOperationsObserverDebug: 90.030 sec, +90.030 sec -- end
+Failing tests:
+	cmuxUITests.testTaskComposerDirectoryFailureMentionsProtectedFolderPermission()
+	cmuxUITests.testTaskComposerPersistsDraftAndAllowsCancelDuringPreparation()
+
+** TEST FAILED **
+
+Testing started

@@ -1,0 +1,18 @@
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmuxUITests/cmuxUITests.swift:1501:25: warning: class property 'current' is unavailable from asynchronous contexts; currentRunLoop cannot be used from async contexts.; this is an error in the Swift 6 language mode
+        RunLoop.current.run(until: Date().addingTimeInterval(5))
+                        ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSRunLoop.h:18:48: note: 'current' declared here
+@property (class, readonly, strong) NSRunLoop *currentRunLoop NS_SWIFT_UNAVAILABLE_FROM_ASYNC("currentRunLoop cannot be used from async contexts.");
+                                               ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmuxUITests/cmuxUITests.swift:1501:25: warning: instance method 'run' is unavailable from asynchronous contexts; run(until:) cannot be used from async contexts.; this is an error in the Swift 6 language mode
+        RunLoop.current.run(until: Date().addingTimeInterval(5))
+                        ^
+Foundation.RunLoop.run:2:11: note: 'run(until:)' declared here
+open func run(until limitDate: Date)}
+          ^
+2026-07-21 11:23:25.629 xcodebuild[39760:78540976] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:23:25.630 xcodebuild[39760:78540976] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:23:34.730 xcodebuild[39760:78540976] [MT] IDETestOperationsObserverDebug: 31.877 elapsed -- Testing started completed.
+2026-07-21 11:23:34.730 xcodebuild[39760:78540976] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-07-21 11:23:34.731 xcodebuild[39760:78540976] [MT] IDETestOperationsObserverDebug: 31.877 sec, +31.877 sec -- end
+Testing started
