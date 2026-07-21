@@ -72701,6 +72701,90 @@
         }
       }
     },
+    "debug.floatingDockMinimize.destination.bottomShelf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Bottom Shelf" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "下部シェルフ" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.bottomShelf.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Glass restore chips sit above the bottom edge of the current workspace." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "現在のワークスペースの下端にガラスの復元チップを表示します。" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.leftRail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Left Rail" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "左レール" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.leftRail.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "A vertical glass rail keeps minimized windows visible beside the workspace." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ワークスペースの左側に縦型のガラスレールを表示します。" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.paletteOnly": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Palette Only" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "コマンドパレットのみ" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.paletteOnly.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Minimized windows stay hidden until restored from the command palette or CLI." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "コマンドパレットまたはCLIで復元するまでウインドウを非表示にします。" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.topTray": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Top Tray" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "上部トレイ" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.topTray.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Glass restore chips sit below the workspace titlebar." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ワークスペースのタイトルバーの下にガラスの復元チップを表示します。" } }
+      }
+    },
+    "debug.floatingDockMinimize.heading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Minimized Window Destination" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "最小化ウインドウの表示先" } }
+      }
+    },
+    "debug.floatingDockMinimize.instructions": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Minimize a floating window with its yellow control. The selected restore UI updates live and remains scoped to the current workspace." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "黄色のボタンでフローティングウインドウを最小化してください。選択した復元UIは即座に更新され、現在のワークスペースだけに表示されます。" } }
+      }
+    },
+    "debug.floatingDockMinimize.picker": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Destination" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "表示先" } }
+      }
+    },
+    "debug.floatingDockMinimize.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Floating Window Minimize Debug" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "フローティングウインドウ最小化のデバッグ" } }
+      }
+    },
     "debug.floatingDockTexture.group": {
       "extractionState": "manual",
       "localizations": {
@@ -73140,6 +73224,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Дисплей вікна розробки…"
+          }
+        }
+      }
+    },
+    "debug.menu.floatingDockMinimizeDebug": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floating Window Minimize Debug…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フローティングウインドウ最小化のデバッグ…"
           }
         }
       }
@@ -101570,6 +101671,13 @@
             "value": "新しいターミナルフローティングウインドウ"
           }
         }
+      }
+    },
+    "floatingDock.minimizedShelf.restoreHelp": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Restore %@" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "%@を復元" } }
       }
     },
     "floatingDock.window.minimize": {
