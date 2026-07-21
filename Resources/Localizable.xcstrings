@@ -72701,6 +72701,20 @@
         }
       }
     },
+    "debug.floatingDockMinimize.destination.bottomRightPill": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "Bottom-Right Pill" } },
+        "ja": { "stringUnit": { "state": "translated", "value": "右下ピル" } }
+      }
+    },
+    "debug.floatingDockMinimize.destination.bottomRightPill.detail": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": { "stringUnit": { "state": "translated", "value": "A compact glass pill in the workspace corner holds one circular restore button per minimized window." } },
+        "ja": { "stringUnit": { "state": "translated", "value": "ワークスペースの右下に、最小化した各ウインドウの丸い復元ボタンを収めたコンパクトなガラスピルを表示します。" } }
+      }
+    },
     "debug.floatingDockMinimize.destination.bottomShelf": {
       "extractionState": "manual",
       "localizations": {
