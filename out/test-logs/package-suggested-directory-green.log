@@ -1,0 +1,32 @@
+Fetching https://github.com/apple/swift-crypto.git from cache
+Fetching https://github.com/raspu/Highlightr.git from cache
+Fetching https://github.com/apple/swift-asn1.git from cache
+Fetched https://github.com/raspu/Highlightr.git from cache (0.03s)
+Fetched https://github.com/apple/swift-asn1.git from cache (0.06s)
+Fetched https://github.com/apple/swift-crypto.git from cache (0.11s)
+Creating working copy for https://github.com/apple/swift-crypto.git
+Creating working copy for https://github.com/apple/swift-asn1.git
+Creating working copy for https://github.com/raspu/Highlightr.git
+Working copy of https://github.com/raspu/Highlightr.git resolved at 2.3.0
+Working copy of https://github.com/apple/swift-asn1.git resolved at 1.7.1
+Working copy of https://github.com/apple/swift-crypto.git resolved at 3.15.1
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CMUXMobileCore' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CMUXMobileCore' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxAgentChat' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxAgentChat' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxAgentChatUI' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxAgentChatUI' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxAuthRuntime' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxAuthRuntime' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileBrowser' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileBrowser' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileCamera' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileCamera' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileDiagnostics' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileDiagnostics' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobilePairedMac' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobilePairedMac' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileShell' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileShell' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileShellModel' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileShellModel' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileSupport' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileSupport' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileTerminalKit' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileTerminalKit' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'CmuxMobileWorkspace' which requires macos 14.0; consider changing the library 'CmuxMobileShellUI' to require macos 14.0 or later, or the product 'CmuxMobileWorkspace' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileShellUI' requires macos 10.13, but depends on the product 'StackAuth' which requires macos 12.0; consider changing the library 'CmuxMobileShellUI' to require macos 12.0 or later, or the product 'StackAuth' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileTerminal' requires macos 10.13, but depends on the product 'CMUXMobileCore' which requires macos 14.0; consider changing the library 'CmuxMobileTerminal' to require macos 14.0 or later, or the product 'CMUXMobileCore' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileTerminal' requires macos 10.13, but depends on the product 'CmuxAgentChat' which requires macos 14.0; consider changing the library 'CmuxMobileTerminal' to require macos 14.0 or later, or the product 'CmuxAgentChat' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileTerminal' requires macos 10.13, but depends on the product 'CmuxMobileDiagnostics' which requires macos 14.0; consider changing the library 'CmuxMobileTerminal' to require macos 14.0 or later, or the product 'CmuxMobileDiagnostics' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileTerminal' requires macos 10.13, but depends on the product 'CmuxMobileSupport' which requires macos 14.0; consider changing the library 'CmuxMobileTerminal' to require macos 14.0 or later, or the product 'CmuxMobileSupport' to require macos 10.13 or earlier.
+error: the library 'CmuxMobileTerminal' requires macos 10.13, but depends on the product 'CmuxMobileTerminalKit' which requires macos 14.0; consider changing the library 'CmuxMobileTerminal' to require macos 14.0 or later, or the product 'CmuxMobileTerminalKit' to require macos 10.13 or earlier.
+error: fatalError

@@ -1,0 +1,16 @@
+2026-07-21 11:16:26.025 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:16:26.026 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:16:53.089 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:16:53.089 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:16:59.628 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:16:59.629 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:17:19.917 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:17:19.917 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:17:58.717 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:17:58.718 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:18:24.369 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 11:18:24.370 xcodebuild[2167:78392735] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 11:18:51.883 xcodebuild[2167:78392735] [MT] IDETestOperationsObserverDebug: 154.791 elapsed -- Testing started completed.
+2026-07-21 11:18:51.888 xcodebuild[2167:78392735] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-07-21 11:18:51.888 xcodebuild[2167:78392735] [MT] IDETestOperationsObserverDebug: 154.791 sec, +154.791 sec -- end
+Testing started
