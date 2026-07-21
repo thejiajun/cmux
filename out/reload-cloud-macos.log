@@ -1,0 +1,32 @@
+PHASE=push
+reload-cloud: capturing working tree onto an ephemeral branch (no PR, no CI)
+reload-cloud: pushed reload-blacksmith/ntfail-1784658254
+PHASE=dispatch
+reload-cloud: dispatching reload-build.yml (platform=macos runner=blacksmith-6vcpu-macos-26 ref=reload-blacksmith/ntfail-1784658254)
+RUN_ID=29857066105
+PHASE=queue
+PHASE=build
+reload-cloud: waiting on run 29857066105 (https://github.com/manaflow-ai/cmux/actions/runs/29857066105)
+PHASE=download
+PHASE=install
+/Users/abdulazizalbahar/Library/Developer/Xcode/DerivedData/cmux-ntfail/Build/Products/Debug/cmux DEV ntfail.app: replacing existing signature
+
+Cloud reload succeeded (builder: blacksmith)
+Run:
+  29857066105 (https://github.com/manaflow-ai/cmux/actions/runs/29857066105)
+Runner:
+  blacksmith-6vcpu-macos-26
+Archive:
+  /Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/artifacts/reload-cloud/blacksmith-29857066105/app.zip
+App path:
+  /Users/abdulazizalbahar/Library/Developer/Xcode/DerivedData/cmux-ntfail/Build/Products/Debug/cmux DEV ntfail.app
+Tag opener:
+  http://127.0.0.1:17320/ntfail
+Timing:
+  dispatch: 8s
+  remote queue+build (gh watch): 460s
+  download: 19s
+  local install+sign: 2s
+  total: 522s
+ARTIFACT_PATH=/Users/abdulazizalbahar/Library/Developer/Xcode/DerivedData/cmux-ntfail/Build/Products/Debug/cmux DEV ntfail.app
+BUILD_OK

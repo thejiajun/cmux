@@ -1,0 +1,234 @@
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/TerminalHardwareKeyResolver.swift:38:13: warning: call to main actor-isolated initializer 'init(input:modifierFlags:action:)' in a synchronous nonisolated context
+            UIKeyCommand(
+            ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKeyCommand.h:99:1: note: calls to initializer 'init(input:modifierFlags:action:)' from outside of its actor context are implicitly asynchronous
++ (instancetype)keyCommandWithInput:(NSString *)input modifierFlags:(UIKeyModifierFlags)modifierFlags action:(SEL)action;
+^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:1706:52: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in a '@Sendable' closure
+                _ = ghostty_surface_binding_action(surface, pointer, UInt(action.utf8.count))
+                                                   ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:1706:52: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in an isolated closure
+                _ = ghostty_surface_binding_action(surface, pointer, UInt(action.utf8.count))
+                                                   ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:1854:9: warning: call to main actor-isolated instance method 'stopKeyboardHeightAnimation()' in a synchronous nonisolated context
+        stopKeyboardHeightAnimation()
+        ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:896:18: note: calls to instance method 'stopKeyboardHeightAnimation()' from outside of its actor context are implicitly asynchronous
+    private func stopKeyboardHeightAnimation() {
+                 ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:896:18: note: main actor isolation inferred from inheritance from class 'UIView'
+    private func stopKeyboardHeightAnimation() {
+                 ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:1855:9: warning: call to main actor-isolated instance method 'disposeSurface()' in a synchronous nonisolated context
+        disposeSurface()
+        ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2452:10: note: calls to instance method 'disposeSurface()' from outside of its actor context are implicitly asynchronous
+    func disposeSurface() {
+         ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2452:10: note: main actor isolation inferred from inheritance from class 'UIView'
+    func disposeSurface() {
+         ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2100:53: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in a '@Sendable' closure
+                ghostty_surface_update_theme_config(surface, preparedConfig)
+                                                    ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2106:48: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in an isolated closure
+                ghostty_surface_process_output(surface, pointer, UInt(buffer.count))
+                                               ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2188:52: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in a '@Sendable' closure
+                _ = ghostty_surface_binding_action(surface, pointer, UInt(action.utf8.count))
+                                                   ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2188:52: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in an isolated closure
+                _ = ghostty_surface_binding_action(surface, pointer, UInt(action.utf8.count))
+                                                   ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2483:34: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in a '@Sendable' closure
+            ghostty_surface_free(surface)
+                                 ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2772:40: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in a '@Sendable' closure
+            ghostty_surface_render_now(surface)
+                                       ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:3136:51: warning: capture of 'surface' with non-Sendable type 'ghostty_surface_t' (aka 'UnsafeMutableRawPointer') in a '@Sendable' closure
+                ghostty_surface_set_content_scale(surface, scale, scale)
+                                                  ^
+Swift.UnsafeMutableRawPointer:1:23: note: struct 'UnsafeMutableRawPointer' does not conform to the 'Sendable' protocol
+@frozen public struct UnsafeMutableRawPointer : @unsafe _Pointer {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:3759:17: warning: call to main actor-isolated instance method 'handleDisplayLinkFire()' in a synchronous nonisolated context
+        target?.handleDisplayLinkFire()
+                ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2578:16: note: calls to instance method 'handleDisplayLinkFire()' from outside of its actor context are implicitly asynchronous
+    @objc func handleDisplayLinkFire() {
+               ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:2578:16: note: main actor isolation inferred from inheritance from class 'UIView'
+    @objc func handleDisplayLinkFire() {
+               ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Sources/CmuxMobileTerminal/GhosttySurfaceView.swift:3758:16: note: add '@MainActor' to make instance method 'handleDisplayLink()' part of global actor 'MainActor'
+    @objc func handleDisplayLink() {
+               ^
+    @MainActor 
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileTerminal/Tests/CmuxMobileTerminalTests/GhosttySurfaceThemeTests.swift:112:43: warning: '#require(_:_:)' is redundant because 'frame.terminalConfigTheme' never equals 'nil' (from macro 'require')
+        terminalConfigTheme: try #require(frame.terminalConfigTheme)
+                                          ^~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/ScreenshotNotificationPresenter.swift:32:13: warning: capture of 'center' with non-Sendable type 'UNUserNotificationCenter' in a '@Sendable' closure
+            center.add(UNNotificationRequest(
+            ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNUserNotificationCenter.h:39:12: note: class 'UNUserNotificationCenter' does not conform to the 'Sendable' protocol
+@interface UNUserNotificationCenter : NSObject
+           ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/ScreenshotNotificationPresenter.swift:2:1: warning: add '@preconcurrency' to treat 'Sendable'-related errors from module 'UserNotifications' as warnings
+import UserNotifications
+^
+@preconcurrency 
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/MobileIrohSettingsView.swift:405:26: warning: converting non-Sendable function value to '@isolated(any) @Sendable (CmxIrohTransportVerificationMode) -> Void' may introduce data races
+                    set: setMode
+                         ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceShellView.swift:119:22: warning: converting non-Sendable function value to '@isolated(any) @Sendable (WorkspaceMacSelection) -> Void' may introduce data races
+                set: select
+                     ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceDetailView+AgentChat.swift:312:16: warning: value 'selectedTerminalID' was defined but never used; consider replacing with boolean test
+        if let selectedTerminalID {
+           ~~~~^
+                                  != nil
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Sources/CmuxMobileShellUI/WorkspaceListUITableView.swift:31:15: warning: 'traitCollectionDidChange' was deprecated in iOS 17.0: Use the trait change registration APIs declared in the UITraitChangeObservable protocol
+        super.traitCollectionDidChange(previousTraitCollection)
+              ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Tests/CmuxMobileShellUITests/WorkspaceMacSelectionTests.swift:619:13: warning: variable 'view' was never mutated; consider changing to 'let' constant
+        var view = workspaceListView(workspaces: [aliasWorkspace], store: store)
+        ~~~ ^
+        let
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Tests/CmuxMobileShellUITests/WorkspaceMacSelectionTests.swift:651:13: warning: variable 'view' was never mutated; consider changing to 'let' constant
+        var view = workspaceListView(workspaces: [], store: store)
+        ~~~ ^
+        let
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Tests/CmuxMobileShellUITests/WorkspaceMacSelectionTests.swift:825:13: warning: variable 'view' was never mutated; consider changing to 'let' constant
+        var view = workspaceListView(
+        ~~~ ^
+        let
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Tests/CmuxMobileShellUITests/WorkspaceMacSelectionTests.swift:619:13: warning: variable 'view' was never mutated; consider changing to 'let' constant
+        var view = workspaceListView(workspaces: [aliasWorkspace], store: store)
+        ~~~ ^
+        let
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Tests/CmuxMobileShellUITests/WorkspaceMacSelectionTests.swift:651:13: warning: variable 'view' was never mutated; consider changing to 'let' constant
+        var view = workspaceListView(workspaces: [], store: store)
+        ~~~ ^
+        let
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/Packages/iOS/CmuxMobileShellUI/Tests/CmuxMobileShellUITests/WorkspaceMacSelectionTests.swift:825:13: warning: variable 'view' was never mutated; consider changing to 'let' constant
+        var view = workspaceListView(
+        ~~~ ^
+        let
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:112:22: warning: non-Sendable parameter type '[AnyHashable : Any]' cannot be sent from caller of protocol requirement 'application(_:didReceiveRemoteNotification:)' into nonisolated implementation; this is an error in the Swift 6 language mode
+    nonisolated func application(
+                     ^
+Swift.Dictionary:1:23: note: generic struct 'Dictionary' does not conform to the 'Sendable' protocol
+@frozen public struct Dictionary<Key, Value> where Key : Hashable {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:11:13: warning: '@preconcurrency' on conformance to 'UIApplicationDelegate' has no effect
+final class CmuxAppDelegate: NSObject, @preconcurrency UIApplicationDelegate, UNUserNotificationCenterDelegate {
+            ^                          ~~~~~~~~~~~~~~~~
+                                       
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:112:22: warning: non-Sendable parameter type '[AnyHashable : Any]' cannot be sent from caller of protocol requirement 'application(_:didReceiveRemoteNotification:)' into nonisolated implementation; this is an error in the Swift 6 language mode
+    nonisolated func application(
+                     ^
+Swift.Dictionary:1:23: note: generic struct 'Dictionary' does not conform to the 'Sendable' protocol
+@frozen public struct Dictionary<Key, Value> where Key : Hashable {
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:11:13: warning: '@preconcurrency' on conformance to 'UIApplicationDelegate' has no effect
+final class CmuxAppDelegate: NSObject, @preconcurrency UIApplicationDelegate, UNUserNotificationCenterDelegate {
+            ^                          ~~~~~~~~~~~~~~~~
+                                       
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:58:23: warning: no 'async' operations occur within 'await' expression
+        let present = await pushCoordinator?.shouldPresentInForeground(
+                      ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:86:24: warning: no 'async' operations occur within 'await' expression
+        let appState = await UIApplication.shared.applicationState
+                       ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:87:9: warning: no 'async' operations occur within 'await' expression
+        await analytics?.capture("ios_push_tapped", [
+        ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmux/CmuxAppDelegate.swift:92:9: warning: no 'async' operations occur within 'await' expression
+        await pushCoordinator?.handleTap(
+        ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmuxUITests/cmuxUITests.swift:1502:25: warning: class property 'current' is unavailable from asynchronous contexts; currentRunLoop cannot be used from async contexts.; this is an error in the Swift 6 language mode
+        RunLoop.current.run(until: Date().addingTimeInterval(5))
+                        ^
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSRunLoop.h:18:48: note: 'current' declared here
+@property (class, readonly, strong) NSRunLoop *currentRunLoop NS_SWIFT_UNAVAILABLE_FROM_ASYNC("currentRunLoop cannot be used from async contexts.");
+                                               ^
+/Users/abdulazizalbahar/Dev/Manaflow/cmuxterm-hq/worktrees/feat-ios-task-errors/ios/cmuxUITests/cmuxUITests.swift:1502:25: warning: instance method 'run' is unavailable from asynchronous contexts; run(until:) cannot be used from async contexts.; this is an error in the Swift 6 language mode
+        RunLoop.current.run(until: Date().addingTimeInterval(5))
+                        ^
+Foundation.RunLoop.run:2:11: note: 'run(until:)' declared here
+open func run(until limitDate: Date)}
+          ^
+2026-07-21 10:48:50.613 xcodebuild[9382:77660312] [MT] IDETestOperationsObserverDebug: 86.001 elapsed -- Testing started completed.
+2026-07-21 10:48:50.613 xcodebuild[9382:77660312] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-07-21 10:48:50.613 xcodebuild[9382:77660312] [MT] IDETestOperationsObserverDebug: 86.001 sec, +86.001 sec -- end
+Failing tests:
+	TaskComposerSuggestedDirectoryTests.focusedTerminalDirectoryWinsThePreviousTaskDirectory()
+
+** TEST FAILED **
+
+Testing started

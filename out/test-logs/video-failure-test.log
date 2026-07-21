@@ -1,0 +1,6 @@
+2026-07-21 13:01:01.550 xcodebuild[88818:81130542] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-07-21 13:01:01.550 xcodebuild[88818:81130542] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-07-21 13:01:18.538 xcodebuild[88818:81130542] [MT] IDETestOperationsObserverDebug: 27.699 elapsed -- Testing started completed.
+2026-07-21 13:01:18.538 xcodebuild[88818:81130542] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-07-21 13:01:18.538 xcodebuild[88818:81130542] [MT] IDETestOperationsObserverDebug: 27.699 sec, +27.699 sec -- end
+Testing started
