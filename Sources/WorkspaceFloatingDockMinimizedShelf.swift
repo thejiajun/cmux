@@ -4,6 +4,7 @@ import Observation
 import SwiftUI
 
 enum WorkspaceFloatingDockMinimizeDestination: String, CaseIterable, Identifiable {
+    case bottomRightPill
     case bottomShelf
     case topTray
     case leftRail
@@ -13,6 +14,8 @@ enum WorkspaceFloatingDockMinimizeDestination: String, CaseIterable, Identifiabl
 
     var title: LocalizedStringResource {
         switch self {
+        case .bottomRightPill:
+            "debug.floatingDockMinimize.destination.bottomRightPill"
         case .bottomShelf:
             "debug.floatingDockMinimize.destination.bottomShelf"
         case .topTray:
@@ -26,6 +29,8 @@ enum WorkspaceFloatingDockMinimizeDestination: String, CaseIterable, Identifiabl
 
     var detail: LocalizedStringResource {
         switch self {
+        case .bottomRightPill:
+            "debug.floatingDockMinimize.destination.bottomRightPill.detail"
         case .bottomShelf:
             "debug.floatingDockMinimize.destination.bottomShelf.detail"
         case .topTray:
@@ -38,11 +43,12 @@ enum WorkspaceFloatingDockMinimizeDestination: String, CaseIterable, Identifiabl
     }
 
     var usesVerticalLayout: Bool { self == .leftRail }
+    var usesCompactIconLayout: Bool { self == .bottomRightPill }
 }
 
 enum WorkspaceFloatingDockMinimizeDebugSettings {
     static let destinationKey = "debugWorkspaceFloatingDockMinimizeDestination"
-    static let defaultDestination = WorkspaceFloatingDockMinimizeDestination.bottomShelf
+    static let defaultDestination = WorkspaceFloatingDockMinimizeDestination.bottomRightPill
 
     static func currentDestination(
         defaults: UserDefaults = .standard
@@ -62,6 +68,16 @@ struct WorkspaceFloatingDockMinimizedShelfLayout {
         guard itemCount > 0, destination != .paletteOnly else { return nil }
 
         switch destination {
+        case .bottomRightPill:
+            let availableWidth = max(50, parentFrame.width - 48)
+            let width = min(max(50, CGFloat(itemCount) * 38 + 14), min(440, availableWidth))
+            let height: CGFloat = 50
+            return CGRect(
+                x: parentFrame.maxX - width - 24,
+                y: parentFrame.minY + 24,
+                width: width,
+                height: height
+            )
         case .bottomShelf, .topTray:
             let availableWidth = max(220, parentFrame.width - 48)
             let width = min(max(220, CGFloat(itemCount) * 164 + 20), min(760, availableWidth))
@@ -84,6 +100,46 @@ struct WorkspaceFloatingDockMinimizedShelfLayout {
         case .paletteOnly:
             return nil
         }
+    }
+
+    static func animationTargetFrame(
+        parentFrame: CGRect,
+        itemCount: Int,
+        destination: WorkspaceFloatingDockMinimizeDestination
+    ) -> CGRect {
+        if destination == .bottomRightPill,
+           let shelfFrame = frame(
+               parentFrame: parentFrame,
+               itemCount: max(1, itemCount),
+               destination: destination
+           ) {
+            return CGRect(
+                x: shelfFrame.maxX - 43,
+                y: shelfFrame.minY + 7,
+                width: 36,
+                height: 36
+            )
+        }
+
+        if let shelfFrame = frame(
+            parentFrame: parentFrame,
+            itemCount: max(1, itemCount),
+            destination: destination
+        ) {
+            return CGRect(
+                x: shelfFrame.midX - 18,
+                y: shelfFrame.midY - 18,
+                width: 36,
+                height: 36
+            )
+        }
+
+        return CGRect(
+            x: parentFrame.midX - 18,
+            y: parentFrame.minY + 31,
+            width: 36,
+            height: 36
+        )
     }
 }
 
@@ -175,6 +231,15 @@ final class WorkspaceFloatingDockMinimizedShelfController: NSObject {
         panel.contentView = nil
     }
 
+    func animationSourceFrame() -> CGRect? {
+        guard let parentWindow else { return nil }
+        return WorkspaceFloatingDockMinimizedShelfLayout.animationTargetFrame(
+            parentFrame: parentWindow.frame,
+            itemCount: itemCount,
+            destination: destination
+        )
+    }
+
     @objc private func parentFrameDidChange(_ notification: Notification) {
         reposition()
     }
@@ -251,12 +316,20 @@ private struct WorkspaceFloatingDockMinimizedShelfView: View {
                 HStack(spacing: 6) {
                     Image(systemName: "macwindow")
                         .font(.system(size: 11, weight: .medium))
-                    Text(item.title)
-                        .lineLimit(1)
+                    if !destination.usesCompactIconLayout {
+                        Text(item.title)
+                            .lineLimit(1)
+                    }
                 }
-                .padding(.horizontal, 10)
-                .frame(height: 32)
-                .frame(maxWidth: destination.usesVerticalLayout ? .infinity : 154, alignment: .leading)
+                .padding(.horizontal, destination.usesCompactIconLayout ? 0 : 10)
+                .frame(
+                    width: destination.usesCompactIconLayout ? 32 : nil,
+                    height: 32
+                )
+                .frame(
+                    maxWidth: destination.usesVerticalLayout ? .infinity : 154,
+                    alignment: .leading
+                )
                 .background(Color.primary.opacity(0.08), in: Capsule())
                 .contentShape(Capsule())
             }
